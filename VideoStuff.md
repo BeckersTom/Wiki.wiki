@@ -4,7 +4,8 @@
         space = pause
         s = frame forward
 ## Audio channel mapping
-    ffmbc -i input.mov -vcodec copy -acodec pcm_s16le -ac 1 -map_audio_channel 0:0:0:0:0:0 output.mov -acodec pcm_s16le -map_audio_channel 0:0:1:0:1:0 -ac 1 -newaudio
+    ffmbc -i input.mov -vcodec copy -acodec pcm_s16le -ac 1 -map_audio_channel 0:0:0:0:0:0 output.mov 
+    -acodec pcm_s16le -map_audio_channel 0:0:1:0:1:0 -ac 1 -newaudio
 # FFmbc
 
 # BMXlib
