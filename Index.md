@@ -1,2 +1,2 @@
-[VideoStuff]
+[[Videostuff|VideoStuff]]
 
