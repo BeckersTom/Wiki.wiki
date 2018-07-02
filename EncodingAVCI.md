@@ -1,1 +1,1 @@
-# Encoding to AVC-I
+# Encoding AVC-I
