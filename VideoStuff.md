@@ -13,7 +13,7 @@
 
     ffmbc -i input.mov -vcodec copy -acodec pcm_s16le -ac 1 -map_audio_channel 0:0:0:0:0:0 output.mov -acodec pcm_s16le -map_audio_channel 0:0:1:0:1:0 -ac 1 -newaudio
 
-    ffmbc.exe -i Vantage4_VRT.mxf -vcodec copy -acodec pcm_s24le -ac 1 -ar 44100 -map_audio_channel 0:1:0:0:1:0 D:\Temp\output_44100.mov -acodec pcm_s24le -map_audio_channel 0:1:1:0:2:0 -ac 1 -ar 44100 -newaudio -acodec pcm_s24le -map_audio_channel 0:1:2:0:3:0 -ac 1 -ar 44100 -newaudio -acodec pcm_s24le -map_audio_channel 0:1:3:0:4:0 -ac 1 -ar 44100 -newaudio 
+    ffmbc -i Vantage4_VRT.mxf -vcodec copy -acodec pcm_s24le -ac 1 -ar 44100 -map_audio_channel 0:1:0:0:1:0 D:\Temp\output_44100.mov -acodec pcm_s24le -map_audio_channel 0:1:1:0:2:0 -ac 1 -ar 44100 -newaudio -acodec pcm_s24le -map_audio_channel 0:1:2:0:3:0 -ac 1 -ar 44100 -newaudio -acodec pcm_s24le -map_audio_channel 0:1:3:0:4:0 -ac 1 -ar 44100 -newaudio 
 
 
 # BMXlib
