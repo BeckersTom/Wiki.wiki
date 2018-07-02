@@ -24,6 +24,6 @@
     ffmbc -i AvidMC_TM.mxf -map_audio_channel 0:1:0:0:1:0 -map_audio_channel 0:2:0:0:1:1 -map_audio_channel 0:3:0:0:1:2 -map_audio_channel 0:4:0:0:1:3 -map_audio_channel 0:5:0:0:1:4 -map_audio_channel 0:6:0:0:1:5 -map_audio_channel 0:7:0:0:1:6 -map_audio_channel 0:8:0:0:1:7 -vcodec copy -acodec pcm_s24le -ac 8 test.mxf
 
 # BMXlib
-## Rewrap AVC-I 100 to ARD-ZDF-HDF Applicatio specification
+## Rewrap AVC-I 100 to ARD-ZDF-HDF Application specification
     bmxtranswrap.exe -o D:\Temp\bmxoutput_48000.mxf --ard-zdf-hdf D:\Temp\output_48000.mxf
     bmxtranswrap.exe -p -t op1a --ard-zdf-hdf -o BMX_ffmbc_AvidMC_TM.mxf ffmbc_AvidMC_TM.mxf
