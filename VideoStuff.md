@@ -26,4 +26,4 @@
 # BMXlib
 ## Rewrap AVC-I 100 to ARD-ZDF-HDF Applicatio specification
     bmxtranswrap.exe -o D:\Temp\bmxoutput_48000.mxf --ard-zdf-hdf D:\Temp\output_48000.mxf
-    bmxtranswrap.exe -p -t op1a --ard-zdf-hdf -o outputop1a.mxf 
+    bmxtranswrap.exe -p -t op1a --ard-zdf-hdf -o BMX_ffmbc_AvidMC_TM.mxf ffmbc_AvidMC_TM.mxf
