@@ -1,13 +1,10 @@
 # XDCamHD 50 Encoding
-    ffmpeg -i <input_file> -pix_fmt yuv422p -vcodec mpeg2video -flags +ildct+ilme -top 1 -dc 10 -flags2
-+ivlc+non_linear_q -qmin 1 -lmin '1*QP2LAMBDA' -vtag xd5c -rc_max_vbv_use 1 -rc_min_vbv_use 1 -b
-50000k -minrate 50000k -maxrate 50000k -bufsize 36408333 -bf 2 -aspect 16:9 -acodec pcm_s16be -f mov
-output.mov -newaudio
+    ffmpeg -i <input_file> -pix_fmt yuv422p -vcodec mpeg2video -flags +ildct+ilme -top 1 -dc 10 -flags2 +ivlc+non_linear_q -qmin 1 -lmin '1*QP2LAMBDA' -vtag xd5c -rc_max_vbv_use 1 -rc_min_vbv_use 1 -b 50000k -minrate 50000k -maxrate 50000k -bufsize 36408333 -bf 2 -aspect 16:9 -acodec pcm_s16be -f mov output.mov -newaudio
 
 # DNxHD Encoding
-    
+    ffmpeg -i <input_file> -vcodec dnxhd -b <bitrate> -an output.mov
 
-| Project Format | Resolution | Frame Size  | Bits |  FPS   | <bitrate> |
+| Project Format | Resolution | Frame Size  | Bits |  FPS   | bitrate   |
 |:--------------:|:----------:|:-----------:|:----:|:------:|:---------:|
 | 1080i / 59.94  | DNxHD 220  | 1920 x 1080 | 8    | 29.97  | 220Mb     |
 | 1080i / 59.94  | DNxHD 145  | 1920 x 1080 | 8    | 29.97  | 145Mb     |
@@ -29,3 +26,7 @@ output.mov -newaudio
 | 720p / 50      | DNxHD 115  | 1280x720    | 8    | 50     | 115Mb     |
 | 720p / 23.976  | DNxHD 90   | 1280x720    | 8    | 23.976 | 90Mb      |
 | 720p / 23.976  | DNxHD 60   | 1280x720    | 8    | 23.976 | 60Mb      |
+
+Add the following option for interlaced modes : -flags +ildct
+
+Add the following option for best quality mode ( very slow ! ) : -mbd rd
