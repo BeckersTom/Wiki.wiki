@@ -1,0 +1,31 @@
+# XDCamHD 50 Encoding
+    ffmpeg -i <input_file> -pix_fmt yuv422p -vcodec mpeg2video -flags +ildct+ilme -top 1 -dc 10 -flags2
++ivlc+non_linear_q -qmin 1 -lmin '1*QP2LAMBDA' -vtag xd5c -rc_max_vbv_use 1 -rc_min_vbv_use 1 -b
+50000k -minrate 50000k -maxrate 50000k -bufsize 36408333 -bf 2 -aspect 16:9 -acodec pcm_s16be -f mov
+output.mov -newaudio
+
+# DNxHD Encoding
+    
+
+| Project Format | Resolution | Frame Size  | Bits |  FPS   | <bitrate> |
+|:--------------:|:----------:|:-----------:|:----:|:------:|:---------:|
+| 1080i / 59.94  | DNxHD 220  | 1920 x 1080 | 8    | 29.97  | 220Mb     |
+| 1080i / 59.94  | DNxHD 145  | 1920 x 1080 | 8    | 29.97  | 145Mb     |
+| 1080i / 50     | DNxHD 185  | 1920 x 1080 | 8    | 25     | 185Mb     |
+| 1080i / 50     | DNxHD 120  | 1920 x 1080 | 8    | 25     | 120Mb     |
+| 1080p / 25     | DNxHD 185  | 1920 x 1080 | 8    | 25     | 185Mb     |
+| 1080p / 25     | DNxHD 120  | 1920 x 1080 | 8    | 25     | 120Mb     |
+| 1080p / 25     | DNxHD 36   | 1920 x 1080 | 8    | 25     | 36Mb      |
+| 1080p / 24     | DNxHD 175  | 1920 x 1080 | 8    | 24     | 175Mb     |
+| 1080p / 24     | DNxHD 115  | 1920 x 1080 | 8    | 24     | 115Mb     |
+| 1080p / 24     | DNxHD 36   | 1920 x 1080 | 8    | 24     | 36Mb      |
+| 1080p / 23.976 | DNxHD 175  | 1920 x 1080 | 8    | 23.976 | 175Mb     |
+| 1080p / 23.976 | DNxHD 115  | 1920 x 1080 | 8    | 23.976 | 115Mb     |
+| 1080p / 23.976 | DNxHD 36   | 1920 x 1080 | 8    | 23.976 | 36Mb      |
+| 1080p / 29.7   | DNxHD 45   | 1920 x 1080 | 8    | 29.97  | 45Mb      |
+| 720p / 59.94   | DNxHD 220  | 1280x720    | 8    | 59.94  | 220Mb     |
+| 720p / 59.94   | DNxHD 145  | 1280x720    | 8    | 59.94  | 145Mb     |
+| 720p / 50      | DNxHD 175  | 1280x720    | 8    | 50     | 175Mb     |
+| 720p / 50      | DNxHD 115  | 1280x720    | 8    | 50     | 115Mb     |
+| 720p / 23.976  | DNxHD 90   | 1280x720    | 8    | 23.976 | 90Mb      |
+| 720p / 23.976  | DNxHD 60   | 1280x720    | 8    | 23.976 | 60Mb      |
