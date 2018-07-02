@@ -30,3 +30,12 @@
 Add the following option for interlaced modes : -flags +ildct
 
 Add the following option for best quality mode ( very slow ! ) : -mbd rd
+
+# MPEG-2 I-frame only Highest Quality Encoding
+
+    ffmpeg -i <input_file> -vcodec mpeg2video -qscale 1 -qmin 1 -intra -an output.m2v
+
+# MPEG-2 Long GOP Encoding
+
+    ffmpeg -i <input_file> -vcodec mpeg2video -b <video_bitrate> -g <gop_size> -bf 2 -b_strategy 1 -acodec mp2 -ab <audio_bitrate> -f vob output.mpg
+
