@@ -22,6 +22,7 @@
     ffmbc -i Input_Studio100.mov -map_audio_channel 0:1:0:0:1:0 -map_audio_channel 0:2:0:0:1:1 -map_audio_channel 0:3:0:0:1:2 -map_audio_channel 0:4:0:0:1:3 -map_audio_channel 0:5:0:0:1:4 -map_audio_channel 0:6:0:0:1:5 -map_audio_channel 0:7:0:0:1:6 -map_audio_channel 0:8:0:0:1:7 -vcodec copy -acodec pcm_s24le -ac 8 test.mxf 
     ffmbc -i AvidMC_Medway.mxf -map_audio_channel 0:1:0:0:1:0 -map_audio_channel 0:1:1:0:1:1 -map_audio_channel 0:2:0:0:1:2 -map_audio_channel 0:2:1:0:1:3 -map_audio_channel 0:3:0:0:1:4 -map_audio_channel 0:3:1:0:1:5 -map_audio_channel 0:4:0:0:1:6 -map_audio_channel 0:4:1:0:1:7 -vcodec copy -acodec pcm_s24le -ac 8 test.mxf 
     ffmbc -i AvidMC_TM.mxf -map_audio_channel 0:1:0:0:1:0 -map_audio_channel 0:2:0:0:1:1 -map_audio_channel 0:3:0:0:1:2 -map_audio_channel 0:4:0:0:1:3 -map_audio_channel 0:5:0:0:1:4 -map_audio_channel 0:6:0:0:1:5 -map_audio_channel 0:7:0:0:1:6 -map_audio_channel 0:8:0:0:1:7 -vcodec copy -acodec pcm_s24le -ac 8 test.mxf
+    ffmbc -i ..\OUT_bmxlib\4535-2-001-AX_bmx.mxf -vcodec prores -profile hq -map_audio_channel 0:1:0:0:1:0 -acodec copy 4535-2-001-AX_bmx_ffmbc.mov -map_audio_channel 0:2:0:0:2:0 -acodec copy -map_audio_channel 0:3:0:0:3:0 -acodec copy -map_audio_channel 0:4:0:0:4:0 -acodec copy -newaudio -newaudio -newaudio
 
 # BMXlib
 ## Rewrap AVC-I 100 to ARD-ZDF-HDF Application specification
