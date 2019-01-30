@@ -6,6 +6,6 @@
 
 [[TestCards|TestCards]]
 
-[[Interlace||Interlace]]
+[[Interlace|Interlace]]
 
 [[Others|Others]]
