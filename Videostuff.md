@@ -8,6 +8,6 @@
 
 [[Interlace|Interlace]]
 
-[[Using Windows Paths in ffmpeg commands|UsingWindowPaths]]
+[[Using Windows Paths in ffmpeg batch commands|UsingWindowPaths]]
 
 [[Others|Others]]
