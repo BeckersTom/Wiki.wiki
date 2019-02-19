@@ -52,3 +52,10 @@ Add the following option for best quality mode ( very slow ! ) : -mbd rd
 ## Temporary H264 encoding for transport to Arvato 
 
     ffmpeg -i Bron.mxf -brand mp42 -map 0:0 -map 0:1 -map 0:2 -map 0:3 -map 0:4 -map 0:5 -map 0:6 -map 0:7 -map 0:8 -pix_fmt yuv420p -vcodec libx264 -preset medium -crf 23 -profile:v high -level 4.1 -aspect 16:9 -flags +ildct+ilme -refs 2 -x264opts b-pyramid=0 -x264opts weightp=0:tff=1 -preset medium -r 25 -vsync 1 -async 1 -acodec libfdk_aac -b:a 128k test_fdkaac.mp4
+
+# Lossless encoding (FFVHuff)
+
+## No audio, no padding
+    ffmpeg -i test.avi -c:v ffvhuff test.mov
+## No audio, padding
+    ffmpeg -i test.avi -c:v ffvhuff test.mov
