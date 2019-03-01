@@ -57,5 +57,8 @@ Add the following option for best quality mode ( very slow ! ) : -mbd rd
 
 ## No audio, no padding
     ffmpeg -i test.avi -c:v ffvhuff test.mov
-## No audio, padding
-    ffmpeg -i test.avi -c:v ffvhuff test.mov
+
+# Cool stuff
+
+## Visualize motionvectors
+    ffplay -flags2 +export_mvs WP00139572_depot.mp4 -vf codecview=mv=pf+bf+bb
