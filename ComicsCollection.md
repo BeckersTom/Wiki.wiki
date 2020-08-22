@@ -1,6 +1,5 @@
-# Comics collection
-## EntityFrameworkCore
-### Scaffold from existing Database
+# EntityFrameworkCore
+## Scaffold from existing Database
 Packages needed:
 - Microsoft.EntityFrameworkCore.Tools
 - Pomelo.EntityFrameworkCore.MySQL
@@ -13,7 +12,7 @@ Tools -> NuGet Package Manager -> Package Manager Console
 
 Provider for MySQL = Pomelo.EntityFrameworkCore.MySQL
 
-### Move ConnectionString to Appsettings
+## Move ConnectionString to Appsettings
 1. Create appsettings.json file in root folder of solution 
   - Change Property : Copy to output directory : Copy always
   - Add Nuget Package : Microsoft.Extensions.Configuration.Json
