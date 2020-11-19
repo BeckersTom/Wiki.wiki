@@ -1,5 +1,5 @@
 # Interactive commands
-* q, ESC            quit
+* q, ESC            - quit
 * f                 toggle full screen
 * p, SPC            pause
 * a                 cycle audio channel in the current program
