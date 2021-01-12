@@ -20,7 +20,7 @@
 1. In Team Explorer: Changes -> Commit message -> Commit all -> Sync -> Push
 ## Pull changes from Github
 1. Open solution in Visual Studio
-1. Sync -> Fetch -> Pull
+1. On 'Git Changes' tab -> Fetch -> Pull
 ## Tag new version
 ## Branch to start development of new version
 ## Merge new version branch with main version
