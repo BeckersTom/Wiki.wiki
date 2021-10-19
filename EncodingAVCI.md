@@ -1,5 +1,6 @@
 # Attempts at encoding AVC-I
 DISCLAIMER: None of the encode attempts below are guaranteed to encode an AVC-Intra file in the same way Panasonic would encode them...
+
 DISCLAIMER: None of the encode attempts below are guaranteed to produce video files that are interoperable with any video system/video player/video transcoder...
  
 [Open Source IRT MXF Creation](http://obe.tv/about-us/obe-blog/item/20-open-source-irt-mxf-creation)
