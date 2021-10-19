@@ -2,6 +2,7 @@
 DISCLAIMER: None of the encode attempts below are guaranteed to encode an AVC-Intra file in the same way Panasonic would encode them...
  
 [Open Source IRT MXF Creation](http://obe.tv/about-us/obe-blog/item/20-open-source-irt-mxf-creation)
+
     1080i : 
     x264.exe input.file --colorprim "bt709" --transfer "bt709" --colormatrix "bt709" --tune psnr --fps 25/1 --interlaced --force-cfr --avcintra-class 100 --output-csp i422 -o out.h264
     raw2bmx.exe -y 09:58:00:00 -t op1a --afd 8 --ard-zdf-hdf -o out.mxf --avci100_1080i out.h264 --wave in.wav --wave in.wav --wave in.wav --wave in.wav
