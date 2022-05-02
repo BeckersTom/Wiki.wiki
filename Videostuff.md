@@ -2,7 +2,7 @@
 
 [[Stuffing Sausages|StuffingSausages]]
 
-[[Encoding AVC-I|EncodingAVCI]]
+[[Encoding AVC-I|Encoding AVCI]]
 
 [[Playing with DV25, D10, AVC-I|PlayingWithDV25D10AVCI]]
 
