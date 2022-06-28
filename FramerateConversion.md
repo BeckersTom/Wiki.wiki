@@ -5,6 +5,7 @@ Duplicate or drop input frames to achieve constant output frame rate fps.
     ffmpeg -i <input_file> -c:a xxxxxx -c:v xxxxxx -r 50 <output_file>
 
 ## -fps _fps_ option
+Convert the video to specified constant frame rate by duplicating or dropping frames as necessary.
 
     ffmpeg -i <input_file> -c:a xxxxxx -c:v xxxxxx -fps 50 <output_file>
 
