@@ -15,5 +15,6 @@ This filter is not designed to function correctly with interlaced media. If you 
     ffmpeg -i <input_file> -c:a xxxxxx -c:v xxxxxx -vf framerate=fps=50 <output_file>
 
 ## minterpolate=fps=_fps_ filter
-Convert the video to specified frame rate using motion interpolation. 
+Convert the video to specified frame rate using motion interpolation.
+
     ffmpeg -i <input_file> -c:a xxxxxx -c:v xxxxxx -vf minterpolate=fps=50 <output_file>
